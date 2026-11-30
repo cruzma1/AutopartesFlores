@@ -85,6 +85,7 @@ Administrador -> VentanaAcceso -> VentanaPrincipal (menú y 5 pantallas)
                                           |
                                      SQLite local
 
+![Arquitectura de Autopartes Flores](docs/diagramaarquitectura.png)
 
 
 Control de versiones
