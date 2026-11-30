@@ -41,9 +41,16 @@ public class VentanaPrincipal extends JFrame {
         menu.add(boton("Buscar autopartes", () -> mostrar("Buscar autopartes")));
         menu.add(boton("Ventas", () -> mostrar("Ventas")));
         menu.add(boton("Cerrar sesión", () -> {
-            new VentanaAcceso(bd).setVisible(true);
-            dispose();
-        }));
+        	int respuesta = JOptionPane.showConfirmDialog(
+        	this,
+        	"Deseas cerrar sesion?",
+        	"Confirmar cierre de sesion",
+        	JOptionPane.YES_NO_OPTION
+    	);
+    	if (respuesta == JOptionPane.YES_OPTION){
+        new VentanaAcceso(bd).setVisible(true);
+        dispose();}
+	}));
         pantallas.add(menu, "Inicio");
         agregarPantalla("Vehículos", vehiculos,
                 boton("Agregar", () -> editarVehiculo(false)),
