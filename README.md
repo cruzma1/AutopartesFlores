@@ -48,7 +48,7 @@ Permite localizar autopartes mediante filtros e identificar el vehículo del cua
 -Ventas
 Permite registrar la venta de una autoparte indicando su fecha y precio. El sistema actualiza automáticamente su disponibilidad para evitar ventas duplicadas y conserva un historial de las operaciones realizadas.
 -Cerrar sesión
-Permite regresar a la pantalla de inicio de sesión.
+Permite cerrar la sesión del administrador mediante un cuadro de diálogo de confirmación. Al aceptar, el sistema regresa a la pantalla de inicio de sesión, al cancelar, permanece en el menú principal.
 
 
 
@@ -98,3 +98,12 @@ GitHub Actions permite automatizar la compilación del proyecto mediante Maven.
 Pruebas
 La compilación se verifica mediante Maven y GitHub Actions.
 Las pruebas funcionales se realizan manualmente para comprobar el inicio de sesión, el registro de vehículos, la administración del catálogo, el inventario, la búsqueda de autopartes y el registro de ventas.
+
+Limitaciones del sistema
+
+- El sistema funciona de manera local
+- El acceso está limitado a una cuenta de administrador
+- No requiere conexión a internet para su funcionamiento habitual
+- No incluye facturación electrónica ni procesamiento de pagos
+- No permite el acceso simultáneo desde diferentes dispositivos
+- No incluye fotografías ni ubicación física exacta de las autopartes
