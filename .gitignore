@@ -1,0 +1,11 @@
+/target/
+/nbproject/private/
+/nb-configuration.xml
+.DS_Store
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.log
+/docs/FASE-III.md
+/docs/FASE-III.md

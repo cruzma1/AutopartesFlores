@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions><action><actionName>run</actionName><packagings><packaging>jar</packaging></packagings><goals><goal>compile</goal><goal>org.codehaus.mojo:exec-maven-plugin:3.5.0:exec</goal></goals><properties><exec.executable>java</exec.executable><exec.args>-classpath %classpath com.autopartesflores.AutopartesFlores</exec.args><exec.classpathScope>runtime</exec.classpathScope></properties></action></actions>
